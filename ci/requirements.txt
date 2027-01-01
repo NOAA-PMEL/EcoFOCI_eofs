@@ -1,7 +1,7 @@
 eofs
 python>=3.8
 matplotlib==3.11.2
-numpy==2.5.5
+numpy==2.6.0
 netcdf4==1.7.6
 pandas==3.1.2
 erddapy==2026.6.12
